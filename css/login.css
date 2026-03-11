@@ -1,0 +1,70 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    /*  implementaasi flex */
+    justify-content: center;
+    /* implementasi grid alignment */
+    align-items: center;
+    background: linear-gradient(to bottom, #9bda9b, #d3e9d9);
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+        url("/image/gambar\ 3.jpg   ");
+}
+
+.container {
+    width: 350px;
+    padding: 40px 30px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.container h2 {
+    margin-bottom: 10px;
+}
+
+.containerp {
+    font-size: 13px;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(235, 251, 237, 0.6);
+}
+
+input:focus {
+    background: white;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #1e5b53;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #23494a;
+}
+

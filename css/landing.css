@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5efe6;
+    margin: 0;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin-left: 25px;
+    font-weight: 500;
+}
+
+/* tombol register */
+
+.register {
+    background: #556b4f;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 10px;
+}
+
+/* GRID */
+
+.container {
+    width: 80%;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 200px 200px;
+    gap: 20px;
+}
+
+.card {
+    background: #e2d8c9;
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.green {
+    background: #556b4f;
+    color: white;
+}
+
+.card img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    opacity: 0.8;
+}
+
+.text {
+    position: relative;
+    z-index: 2;
+}
